@@ -1,7 +1,7 @@
 # 📋 Sistema de Cadastro de Clientes
 
 Aplicação desktop desenvolvida em Python com interface gráfica PyQt5 e banco de dados PostgreSQL.  
-O sistema permite cadastrar, consultar, atualizar e excluir clientes de forma simples e intuitiva.
+O sistema permite cadastrar, consultar, atualizar e excluir clientes de forma simples e intuitiva.            
 
 ---
 
@@ -100,3 +100,10 @@ A janela principal é dividida em dois painéis:
 
 **Matheus Bittencourt**  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-bittencourt-3b31a3177)
+
+                                                           SISTEMA FUNCIONANDO
+<img width="952" height="632" alt="Captura de tela 2026-08-04 012723" src="https://github.com/user-attachments/assets/2fe71384-00bd-4303-a394-15961523d0f4" />
+
+<img width="952" height="632" alt="image" src="https://github.com/user-attachments/assets/5678a668-23c2-434f-b48a-a3b558aa95b6" />
+
+
