@@ -53,7 +53,7 @@ sistema-cadastro-clientes/
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/sistema-cadastro-clientes.git
+git clone https://github.com/mathbittencourt10-netizen/sistema-cadastro-clientes.git
 cd sistema-cadastro-clientes
 ```
 
